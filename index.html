@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COVID-19 Early Outbreak Dashboard</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Chart.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Connect JavaScript file -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Dashboard heading -->
+    <header>
+        <h1>COVID-19 Early Outbreak Dashboard</h1>
+        <p>Explore the early spread of COVID-19 between February and March 2020</p>
+    </header>
+
+    <!-- Main dashboard content -->
+    <main class="container">
+
+        <!-- Country selection -->
+        <section class="filters">
+            <label for="countrySelect">Select Country:</label>
+
+            <select id="countrySelect">
+                <option value="">Select a country</option>
+            </select>
+        </section>
+
+        <!-- Statistics cards -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Confirmed Cases</h3>
+                <p id="confirmedCases">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Deaths</h3>
+                <p id="deaths">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Recoveries</h3>
+                <p id="recoveries">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Cases</h3>
+                <p id="activeCases">0</p>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+        <section class="chart-container">
+            <h2>COVID-19 Cases Over Time</h2>
+            <canvas id="casesChart"></canvas>
+        </section>
+
+        <section class="chart-container">
+            <h2>Increase in Confirmed Cases</h2>
+            <canvas id="increaseChart"></canvas>
+        </section>
+
+    </main>
+
+</body>
+</html>
